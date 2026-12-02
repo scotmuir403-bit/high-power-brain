@@ -1,7 +1,8 @@
 ---
 date: 2026-12-02
 day: Wednesday
-status: scheduled
+status: posted
+posted_at: 2026-12-02T07:10:30Z
 ---
 
 This is what I'm building for my first client. I want to be specific, because vague building-in-public posts aren't that useful.
