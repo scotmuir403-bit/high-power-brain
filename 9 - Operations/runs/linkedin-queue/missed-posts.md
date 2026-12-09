@@ -20,3 +20,4 @@
 - 2026-11-08: No post file found. (Sunday — no scheduled post)
 - 2026-12-05: No post file found. (Saturday — no scheduled post)
 - 2026-12-08: No post file found.
+- 2026-12-09: No post file found.
