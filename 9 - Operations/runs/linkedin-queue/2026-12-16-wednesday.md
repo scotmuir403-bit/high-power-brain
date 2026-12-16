@@ -1,7 +1,8 @@
 ---
 date: 2026-12-16
 day: Wednesday
-status: scheduled
+status: posted
+posted_at: 2026-12-16T07:09:00Z
 ---
 
 Here's what an AI content system actually does for a small business — and what it doesn't.
