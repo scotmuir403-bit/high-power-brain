@@ -1,7 +1,8 @@
 ---
 date: 2026-12-23
 day: Wednesday
-status: scheduled
+status: posted
+posted_at: 2026-12-23T07:09:00Z
 ---
 
 When a small business owner tells me they "just don't have time for content", I believe them.
